@@ -232,7 +232,8 @@ footer{padding-top:28px;border-top:1px solid var(--line);font-size:13.5px;color:
 </main>
 </div>
 
-<script src="data.js"></script>
+<!-- data.js는 GitHub Pages 캐시(10분)를 피하려고 매번 새로 받는다 -->
+<script>document.write('<script src="data.js?t='+Date.now()+'"><\/script>')</script>
 <script>
 const UI={research:['Research Interests','연구 분야'],experience:['Education & Experience','학력·경력'],publications:['Publications','논문'],conferences:['Conferences','학술대회 발표'],projects:['Projects','연구 과제'],activities:['Activities','활동'],awards:['Honors and Awards','수상·장학'],news:['News','소식'],
  All:['All','전체'],International:['International','국제'],Domestic:['Domestic','국내'],Abstract:['Abstract','초록'],review:['Under review','심사 중'],
