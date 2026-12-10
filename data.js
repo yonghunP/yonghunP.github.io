@@ -192,6 +192,7 @@ const ACTIVITIES = [
 
 /* Honors. img는 images/awards/ 아래 파일 */
 const AWARDS = [
+  {d: '2026', img: 'a08.webp', t: {ko: '대한기계학회 신뢰성부문 2026 20주년 기념 학술대회 우수논문상', en: 'Best Paper Award, KSME Reliability Division 20th Anniversary Conference 2026'}},
   {d: '2026', img: 'a01.webp', t: {ko: '한국PHM학회 PHM Korea 2026 우수논문상(포스터) (공저)', en: 'Best Paper Award (Poster), PHM Korea 2026 (co-author)'}},
   {d: '2026', img: 'a02.webp', t: {ko: '제3회 풍력발전량 예측 AI 경진대회 BARAM 2026 특별상', en: 'Special Prize, 3rd Wind Power Forecasting AI Competition (BARAM 2026)'}},
   {d: '2026', img: 'a03.webp', t: {ko: '한국연구재단 2026년도 이공분야 학문후속세대지원사업 박사과정생 연구장려금', en: 'NRF Ph.D. Research Fellowship, National Research Foundation of Korea (2026)'}},
