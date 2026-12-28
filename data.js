@@ -203,6 +203,8 @@ const AWARDS = [
 ];
 
 const NEWS = [
+  {d: '2026.01', t: {ko: '현대로템, 2세대 EMU-320 초도분 조기 출고 (현대로템 보도자료) · 관련 과제: 고속열차 베어링 이상감지, (주)코아칩스', en: 'Hyundai Rotem rolls out the first second-generation EMU-320 high-speed trains ahead of schedule (Hyundai Rotem press release, in Korean) · Related project: bearing anomaly detection for high-speed trains, with Coachips'},
+   url: 'https://www.hyundai-rotem.co.kr/ko/company/press/details.do?seq=2566'},
   {d: '2024.11', t: {ko: '아주대학교 정준하 교수·학생팀, 글로벌 대회 ‘PHM 데이터 챌린지’ 입상 (한국강사신문)', en: 'Ajou University team led by Prof. Joon Ha Jung places 3rd in the PHM Society Data Challenge (Lecturer News, in Korean)'},
    url: 'https://www.lecturernews.com/news/articleView.html?idxno=167154'}
 ];
